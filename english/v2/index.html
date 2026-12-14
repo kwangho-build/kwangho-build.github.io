@@ -957,7 +957,7 @@ main{
      ================================================================ */
   var GEN = {
     MODELS: ['gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-3.5-flash'],
-    TIMEOUTS: [7000, 7000, 8000],
+    TIMEOUTS: [15000, 15000, 20000],
     ENDPOINT: 'https://generativelanguage.googleapis.com/v1beta/models/'
   };
 
@@ -1213,7 +1213,7 @@ main{
     }
     if (kind === 'timeout'){
       return { title: 'AI 응답이 늦어 끊었어요.',
-        msg: '8초 안에 답이 오지 않아 멈췄어요. 한 번 더 눌러 주세요.', keyIssue: false };
+        msg: '응답이 너무 오래 걸려 멈췄어요. 한 번 더 눌러 주세요.', keyIssue: false };
     }
     if (kind === 'quota'){
       return { title: '무료 사용 한도를 넘었어요.',
